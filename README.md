@@ -47,6 +47,18 @@ uv run marimo edit notebooks/07_encryption_mac_composition.py
 各方式のNotebookの入力欄でUTF-8メッセージ、AAD、nonceを変更すると再計算されます。バイト列は
 16進数で表示します。すべてのNotebookにも教材専用である旨を明記しています。
 
+## 可視化ページを開く
+
+Notebookとは別に、ビルド不要の単一HTMLで計算過程をバイト単位に可視化したページを
+`visualizations/`に置いています。ブラウザで直接開くだけで動作し、GitHub Pagesでも
+公開されます（<https://koin3z.github.io/cryptography-lab/>）。
+
+```bash
+xdg-open visualizations/index.html
+```
+
+詳細は[`visualizations/README.md`](visualizations/README.md)を参照してください。
+
 ## テストと静的チェック
 
 ```bash
